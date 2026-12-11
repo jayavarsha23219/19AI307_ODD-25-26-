@@ -21,8 +21,8 @@ To write a Java program that reverses a given string entered by the user.
  ```
 /*
 Program to implement a Strings and Math Function using Java
-Developed by: AJITH A
-RegisterNumber:  212224230012
+Developed by: JAYAVARSHA T
+RegisterNumber:  212223040075
 */
 ```
 
